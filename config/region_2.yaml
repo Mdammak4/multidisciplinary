@@ -1,0 +1,9 @@
+id: region_2
+country: ""
+languages: [ar, fr]
+timezone: ""
+authorities: []
+applicable_texts: []   # name, topic, date, version
+grid: {type: cell, size_m: 500}   # to confirm: road segment or cell
+time_step: 1h                     # to confirm: hour or day
+bbox: []

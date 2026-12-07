@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+*.mp4
+*.avi
+*.pt
+*.onnx
+*.tflite

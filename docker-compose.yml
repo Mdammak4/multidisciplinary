@@ -1,0 +1,2 @@
+services: {}
+# to fill: message bus, database, A7 server and one service per agent / mock
